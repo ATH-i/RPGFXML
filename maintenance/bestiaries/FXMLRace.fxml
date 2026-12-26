@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import java.net.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" fx:id="rootPane" maxHeight="686.0" maxWidth="1008.0" prefHeight="686.0" prefWidth="1008.0" styleClass="anchor-pane" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="maintenance.bestiaries.FXMLRaceController">
+    <stylesheets>
+        <URL value="@fxmlrace.css" />
+    </stylesheets>
+   <children>
+      <ImageView fitHeight="564.0" fitWidth="853.0" layoutX="88.0" layoutY="88.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/book.png" />
+         </image>
+      </ImageView>
+      <TabPane fx:id="mainTabPane" prefHeight="686.0" prefWidth="1008.0" styleClass="anchor-pane" tabClosingPolicy="UNAVAILABLE">
+        <tabs>
+          <Tab fx:id="tabRace" text="Guide To Races">
+            <content>
+              <AnchorPane maxHeight="600.0" maxWidth="800.0" minHeight="0.0" minWidth="0.0" prefHeight="600.0" prefWidth="800.0">
+                     <children>
+                        <Button fx:id="del" layoutX="76.0" layoutY="120.0" mnemonicParsing="false" onAction="#delclick" prefHeight="39.0" prefWidth="76.0" text="Delete" />
+                        <Button fx:id="create" layoutX="76.0" layoutY="65.0" mnemonicParsing="false" onAction="#createclick" prefHeight="39.0" prefWidth="76.0" text="Create" />
+                        <Button fx:id="edit" layoutX="76.0" layoutY="173.0" mnemonicParsing="false" onAction="#editclick" prefHeight="39.0" prefWidth="76.0" text="Edit" />
+                        <Button fx:id="prev" layoutX="104.0" layoutY="514.0" mnemonicParsing="false" onAction="#prevclick" text="prev" />
+                        <Button fx:id="back" layoutX="83.0" layoutY="459.0" mnemonicParsing="false" onAction="#backclick" prefHeight="39.0" prefWidth="76.0" text="Back" />
+                        <Label layoutX="560.0" layoutY="312.0" text="Race Description :" />
+                        <TableView fx:id="tbrc" prefHeight="39.0" prefWidth="142.0" visible="false">
+                           <columns>
+                              <TableColumn prefWidth="75.0" text="C1" />
+                              <TableColumn prefWidth="75.0" text="C2" />
+                           </columns>
+                        </TableView>
+                        <TextArea fx:id="txtDesc" editable="false" layoutX="560.0" layoutY="352.0" prefHeight="177.0" prefWidth="280.0" wrapText="true" />
+                        <TextField fx:id="txtId" editable="false" layoutX="224.0" layoutY="90.0" prefHeight="39.0" prefWidth="210.0" />
+                        <Button fx:id="next" layoutX="849.0" layoutY="514.0" mnemonicParsing="false" onAction="#nextclick" text="Next" />
+                        <Label layoutX="170.0" layoutY="96.0" text="Id : " />
+                        <Label fx:id="txteffectdesc" layoutX="213.0" layoutY="381.0" prefHeight="119.0" prefWidth="200.0" textAlignment="JUSTIFY" wrapText="true" />
+                        <Label layoutX="152.0" layoutY="325.0" text="Effect Desc :" />
+                        <ImageView fx:id="img_rc" fitHeight="177.0" fitWidth="200.0" layoutX="602.0" layoutY="76.0" pickOnBounds="true" preserveRatio="true" />
+                        <Label fx:id="txtEffect" layoutX="171.0" layoutY="219.0" prefHeight="27.0" prefWidth="228.0" text="ef" />
+                        <Label fx:id="txtRace" layoutX="170.0" layoutY="173.0" prefHeight="27.0" prefWidth="228.0" text="rc" />
+                     </children>
+                  </AnchorPane>
+            </content>
+          </Tab>
+          <Tab fx:id="tabClasses" text="Guide To Races">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <Button fx:id="next1" layoutX="852.0" layoutY="501.0" mnemonicParsing="false" onAction="#nextclickcls" text="Next" />
+                        <Button fx:id="back1" layoutX="76.0" layoutY="454.0" mnemonicParsing="false" onAction="#backclick" prefHeight="39.0" prefWidth="76.0" text="Back" />
+                        <Button fx:id="prev1" layoutX="102.0" layoutY="509.0" mnemonicParsing="false" onAction="#prevclickcls" text="prev" />
+                        <Button fx:id="edit1" layoutX="76.0" layoutY="172.0" mnemonicParsing="false" onAction="#editclickcls" prefHeight="39.0" prefWidth="76.0" text="Edit" />
+                        <Button fx:id="create1" layoutX="76.0" layoutY="62.0" mnemonicParsing="false" onAction="#createclickcls" prefHeight="39.0" prefWidth="76.0" text="Create" />
+                        <Button fx:id="del1" layoutX="76.0" layoutY="114.0" mnemonicParsing="false" onAction="#delclickcls" prefHeight="39.0" prefWidth="76.0" text="Delete" />
+                        <TableView fx:id="tbcls" layoutX="685.0" layoutY="25.0" prefHeight="38.0" prefWidth="114.0" visible="false">
+                          <columns>
+                            <TableColumn prefWidth="75.0" text="C1" />
+                            <TableColumn prefWidth="75.0" text="C2" />
+                          </columns>
+                        </TableView>
+                        <ImageView fx:id="imgcls" fitHeight="177.0" fitWidth="200.0" layoutX="602.0" layoutY="93.0" pickOnBounds="true" preserveRatio="true" />
+                        <Label layoutX="164.0" layoutY="109.0" text="Id :" />
+                        <Label layoutX="164.0" layoutY="194.0" text="Class :" />
+                        <Label layoutX="561.0" layoutY="342.0" text="Description :" />
+                        <Label layoutX="164.0" layoutY="356.0" text="Class Bonus :" />
+                        <TextField fx:id="txtidcls" editable="false" layoutX="164.0" layoutY="142.0" />
+                        <TextField fx:id="txtcls" editable="false" layoutX="164.0" layoutY="229.0" />
+                        <TextArea fx:id="txtclsdesc" editable="false" layoutX="558.0" layoutY="379.0" prefHeight="130.0" prefWidth="287.0" wrapText="true" />
+                        <TextArea fx:id="txtbonus" editable="false" layoutX="164.0" layoutY="386.0" prefHeight="135.0" prefWidth="307.0" wrapText="true" />
+                     </children></AnchorPane>
+            </content>
+          </Tab>
+          <Tab fx:id="tabWorld" text="Explored Regions">
+               <content>
+                  <AnchorPane prefHeight="200.0" prefWidth="200.0">
+                     <children>
+                        <Button fx:id="delwld" layoutX="77.0" layoutY="98.0" mnemonicParsing="false" onAction="#delclickwld" prefHeight="39.0" prefWidth="76.0" text="Delete" />
+                        <Button fx:id="createwld" layoutX="77.0" layoutY="50.0" mnemonicParsing="false" onAction="#createclickwld" prefHeight="39.0" prefWidth="76.0" text="Create" />
+                        <Button fx:id="editwld" layoutX="77.0" layoutY="145.0" mnemonicParsing="false" onAction="#editclickwld" prefHeight="39.0" prefWidth="76.0" text="Edit" />
+                        <Button fx:id="prev11" layoutX="104.0" layoutY="492.0" mnemonicParsing="false" onAction="#prevclickwld" text="prev" />
+                        <Button fx:id="back11" layoutX="78.0" layoutY="439.0" mnemonicParsing="false" onAction="#backclick" prefHeight="39.0" prefWidth="76.0" text="Back" />
+                        <Button fx:id="next11" layoutX="846.0" layoutY="492.0" mnemonicParsing="false" onAction="#nextclickwld" text="Next" />
+                        <ImageView fx:id="imgwld" fitHeight="229.0" fitWidth="251.0" layoutX="583.0" layoutY="81.0" pickOnBounds="true" preserveRatio="true" />
+                        <Label layoutX="194.0" layoutY="137.0" text="Id" />
+                        <Label layoutX="168.0" layoutY="195.0" text="Region" />
+                        <Label layoutX="154.0" layoutY="250.0" text="Distance" />
+                        <TextField fx:id="txtidReg" editable="false" layoutX="243.0" layoutY="131.0" />
+                        <TextField fx:id="txtReg" editable="false" layoutX="243.0" layoutY="189.0" />
+                        <TextField fx:id="txtDist" editable="false" layoutX="243.0" layoutY="245.0" />
+                        <TableView fx:id="tbwld" layoutX="115.0" layoutY="371.0" prefHeight="68.0" prefWidth="225.0" visible="false">
+                          <columns>
+                            <TableColumn prefWidth="75.0" text="C1" />
+                            <TableColumn prefWidth="75.0" text="C2" />
+                          </columns>
+                        </TableView>
+                        <TextArea fx:id="descReg" layoutX="168.0" layoutY="327.0" prefHeight="185.0" prefWidth="305.0" wrapText="true" />
+                     </children>
+                  </AnchorPane>
+               </content></Tab>
+        </tabs>
+      </TabPane>
+   </children>
+</AnchorPane>

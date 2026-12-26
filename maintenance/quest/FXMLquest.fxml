@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.text.*?>
+<?import java.lang.*?>
+<?import java.net.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="537.0" prefWidth="721.0" styleClass="mainFxmlClass" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="maintenance.quest.FXMLquestController">
+    <stylesheets>
+        <URL value="@fxmlquest.css" />
+    </stylesheets>
+   <children>
+      <ComboBox fx:id="cbQuest" layoutX="25.0" layoutY="79.0" onAction="#selectionchange" prefHeight="39.0" prefWidth="200.0" promptText="Quest" />
+      <ComboBox fx:id="cbHero1" layoutX="250.0" layoutY="79.0" prefHeight="39.0" prefWidth="150.0" promptText="Hero 1" />
+      <ComboBox fx:id="cbHero2" layoutX="250.0" layoutY="139.0" prefHeight="39.0" prefWidth="150.0" promptText="Hero 2" />
+      <ComboBox fx:id="cbHero3" layoutX="250.0" layoutY="197.0" prefHeight="39.0" prefWidth="150.0" promptText="Hero 3" />
+      <ImageView fitHeight="154.0" fitWidth="92.0" layoutX="512.0" layoutY="128.0" opacity="0.14" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/logo.png" />
+         </image>
+      </ImageView>
+      <Button fx:id="start" layoutX="250.0" layoutY="253.0" mnemonicParsing="false" onAction="#startclick" prefHeight="39.0" prefWidth="150.0" text="Start" />
+      <Button fx:id="back" layoutX="617.0" layoutY="14.0" mnemonicParsing="false" onAction="#backclick" prefHeight="39.0" prefWidth="92.0" text="Back" />
+      <Label fx:id="lblQuestInfo" layoutX="25.0" layoutY="401.0" prefHeight="52.0" prefWidth="373.0" styleClass="info" textAlignment="JUSTIFY" wrapText="true">
+         <font>
+            <Font size="16.0" />
+         </font></Label>
+      <Label fx:id="lblEstimate" layoutX="24.0" layoutY="452.0" prefHeight="52.0" prefWidth="373.0" textAlignment="JUSTIFY" />
+      <ProgressBar fx:id="pbQuest" layoutX="25.0" layoutY="346.0" prefHeight="39.0" prefWidth="373.0" progress="0.0" />
+      <Label fx:id="lblResult" layoutX="128.0" layoutY="352.0" prefHeight="27.0" prefWidth="168.0" text="QUEST COMPLETED" />
+      <Label fx:id="lblTime" layoutX="186.0" layoutY="316.0" text="Time" />
+      <Label layoutX="25.0" layoutY="14.0" prefHeight="39.0" prefWidth="336.0" styleClass="title" text="Quest Simulation" />
+      <ImageView fx:id="imgRegion" fitHeight="180.0" fitWidth="180.0" layoutX="25.0" layoutY="136.0" pickOnBounds="true" preserveRatio="true" />
+      <Button fx:id="logview" layoutX="512.0" layoutY="14.0" mnemonicParsing="false" onAction="#logclick" prefHeight="39.0" prefWidth="92.0" text="Log" />
+      <Rectangle fx:id="logRect" arcHeight="5.0" arcWidth="5.0" disable="true" fill="#ffdeb8" height="509.0" layoutX="13.0" layoutY="18.0" stroke="#ffdeb8" strokeType="INSIDE" visible="false" width="698.0" />
+      <Label fx:id="lblDesc" layoutX="468.0" layoutY="78.0" prefHeight="192.0" prefWidth="180.0" styleClass="desc" wrapText="true" />
+      <TableView fx:id="tblog" disable="true" layoutX="24.0" layoutY="90.0" prefHeight="431.0" prefWidth="676.0" visible="false">
+        <columns>
+          <TableColumn prefWidth="75.0" styleClass="qlogs" text="C1" />
+          <TableColumn prefWidth="75.0" text="C2" />
+        </columns>
+      </TableView>
+      <ImageView fx:id="loglogo" fitHeight="366.0" fitWidth="593.0" layoutX="166.0" layoutY="140.0" opacity="0.14" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../../img/logo.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="LogText" disable="true" layoutX="24.0" layoutY="40.0" prefHeight="39.0" prefWidth="607.0" styleClass="questlog" text="QUEST LOG" visible="false" />
+      <Button fx:id="logClose" disable="true" layoutX="680.0" layoutY="1.0" mnemonicParsing="false" onAction="#logCloseclick" prefHeight="39.0" prefWidth="39.0" text="X" visible="false" />
+   </children>
+</AnchorPane>

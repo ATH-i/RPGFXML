@@ -1,0 +1,104 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+    -fx-font-family: "Terminal 16 Unicode";
+    
+
+}
+.root {
+    -fx-background-color: transparent;
+}
+
+.anchor-pane {
+    -fx-background-color: transparent;
+}
+.tooltip {
+    -fx-background-color: #42372f;
+    -fx-text-fill: #f5e8cb;
+    -fx-font-size: 13px;
+    -fx-font-family: "Arial";
+    -fx-background-radius: 3px;
+    -fx-border-color: #c5a66b;
+    -fx-border-width: 1px;
+    -fx-padding: 7px 10px;
+}
+.combo-box {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-background-color: linear-gradient(#2c1f14, #4a3421);
+    -fx-border-color: #b8860b;
+    -fx-cursor:hand;
+}
+.combo-box .list-cell {
+    -fx-text-fill: #f5e6c8;
+    -fx-background-color: linear-gradient(#2c1f14, #4a3421);
+    -fx-cursor: hand;
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: rgba(80, 55, 25, 0.9);
+    -fx-text-fill: #ffe082;
+    -fx-cursor: hand;
+}
+
+.combo-box:hover{
+    -fx-background-color: rgba(80, 55, 25, 0.9);
+    -fx-text-fill: #ffe082;
+    -fx-cursor: hand;
+}
+
+.combo-box:pressed{
+    -fx-cursor: default;
+}
+.button {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-font-size: 12px;
+    -fx-pref-height: 44px;
+    -fx-background-color: linear-gradient(#2c1f14, #4a3421);
+    -fx-border-color: #b8860b;
+    -fx-border-width: 1.5;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-text-fill: #f5e6c8;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-background-color: linear-gradient(#4a3421, #7a5a32);
+    -fx-text-fill: #ffe082;
+}
+.text-area {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-text-fill: black;
+    -fx-background-color: transparent;
+    -fx-control-inner-background: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.text-area .scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.text-area .scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.text-area .scroll-pane .content {
+    -fx-background-color: transparent;
+}
+.label{
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-text-fill: black;
+}
+.text-field {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-background-color: burlywood;
+    -fx-text-fill: black;
+    -fx-border-color: transparent;
+    -fx-background-insets: 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+

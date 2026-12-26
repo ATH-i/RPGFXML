@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import java.net.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="637.0" prefWidth="1060.0" styleClass="bulletin-board" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="maintenance.hero_stats.FXMLherostatsController">
+    <stylesheets>
+        <URL value="@fxmlherostats.css" />
+    </stylesheets>
+   <children>
+      <TableView fx:id="tbstats" layoutX="130.0" layoutY="185.0" prefHeight="9.0" prefWidth="89.0" visible="false">
+        <columns>
+          <TableColumn prefWidth="75.0" text="C1" />
+          <TableColumn prefWidth="75.0" text="C2" />
+        </columns>
+      </TableView>
+      <ImageView fx:id="imgprof" fitHeight="264.0" fitWidth="273.0" layoutX="43.0" layoutY="87.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/drhr.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="eqChar" fitHeight="264.0" fitWidth="273.0" layoutX="43.0" layoutY="87.0" pickOnBounds="true" preserveRatio="true" />
+      <Label layoutX="333.0" layoutY="78.0" styleClass="tulis" text="Name" />
+      <Label layoutX="43.0" layoutY="40.0" styleClass="tulis" text="ID :" />
+      <TextField fx:id="txtid" editable="false" layoutX="83.0" layoutY="34.0" />
+      <Label layoutX="334.0" layoutY="140.0" styleClass="tulis" text="Race" />
+      <Label layoutX="333.0" layoutY="204.0" styleClass="tulis" text="Class" />
+      <TextField fx:id="txtnm" editable="false" layoutX="414.0" layoutY="72.0" prefHeight="39.0" prefWidth="232.0" />
+      <TextField fx:id="txtrc" editable="false" layoutX="414.0" layoutY="134.0" prefHeight="39.0" prefWidth="232.0" />
+      <TextField fx:id="txtcs" editable="false" layoutX="414.0" layoutY="198.0" prefHeight="39.0" prefWidth="232.0" />
+      <Label layoutX="334.0" layoutY="261.0" styleClass="tulis" text="Effect" />
+      <TextField fx:id="txtef" editable="false" layoutX="414.0" layoutY="259.0" prefHeight="39.0" prefWidth="232.0" />
+      <Button fx:id="back" layoutX="14.0" layoutY="603.0" mnemonicParsing="false" onAction="#backclick" prefHeight="39.0" prefWidth="74.0" stylesheets="@fxmlherostats.css" text="Back" />
+      <Button fx:id="next" layoutX="859.0" layoutY="595.0" mnemonicParsing="false" onAction="#nextclick" styleClass="inv-btn">
+         <graphic>
+            <ImageView fitHeight="55.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../img/next.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="prev" layoutX="803.0" layoutY="595.0" mnemonicParsing="false" onAction="#prevclick" styleClass="inv-btn">
+         <graphic>
+            <ImageView fitHeight="55.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true" rotate="-180.0">
+               <image>
+                  <Image url="@../../img/next.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="first" layoutX="733.0" layoutY="590.0" mnemonicParsing="false" onAction="#firstclick" prefHeight="60.0" prefWidth="74.0" styleClass="inv-btn">
+         <graphic>
+            <ImageView fitHeight="55.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true" rotate="-180.0">
+               <image>
+                  <Image url="@../../img/last.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <Button fx:id="last" layoutX="902.0" layoutY="590.0" mnemonicParsing="false" onAction="#lastclick" prefHeight="59.0" prefWidth="74.0" styleClass="inv-btn">
+         <graphic>
+            <ImageView fitHeight="55.0" fitWidth="50.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../img/last.png" />
+               </image>
+            </ImageView>
+         </graphic>
+      </Button>
+      <TableView fx:id="tbinfo" layoutX="698.0" layoutY="381.0" prefHeight="39.0" prefWidth="130.0" visible="false">
+        <columns>
+          <TableColumn prefWidth="37.0" text="C1" />
+          <TableColumn prefWidth="113.0" text="C2" />
+        </columns>
+      </TableView>
+      <TextField fx:id="txtfr" editable="false" layoutX="414.0" layoutY="316.0" prefHeight="39.0" prefWidth="232.0" />
+      <Label layoutX="332.0" layoutY="322.0" styleClass="tulis" text="From" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#c9b075" height="95.0" layoutX="874.0" layoutY="309.0" stroke="#4a443c" strokeType="INSIDE" strokeWidth="7.0" width="95.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#c9b075" height="95.0" layoutX="742.0" layoutY="74.0" stroke="#4a443c" strokeType="INSIDE" strokeWidth="7.0" width="95.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#c9b075" height="95.0" layoutX="742.0" layoutY="192.0" stroke="#4a443c" strokeType="INSIDE" strokeWidth="7.0" width="95.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#c9b075" height="95.0" layoutX="874.0" layoutY="430.0" stroke="#4a443c" strokeType="INSIDE" strokeWidth="7.0" width="95.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#c9b075" height="95.0" layoutX="872.0" layoutY="192.0" stroke="#4a443c" strokeType="INSIDE" strokeWidth="7.0" width="95.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#c9b075" height="95.0" layoutX="872.0" layoutY="74.0" stroke="#4a443c" strokeType="INSIDE" strokeWidth="7.0" width="95.0" />
+      <ImageView fx:id="special" fitHeight="100.0" fitWidth="95.0" layoutX="742.0" layoutY="74.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/item.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="headgear" fitHeight="100.0" fitWidth="95.0" layoutX="872.0" layoutY="74.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/headgear.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="item" fitHeight="100.0" fitWidth="95.0" layoutX="742.0" layoutY="192.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/special.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="body" fitHeight="100.0" fitWidth="95.0" layoutX="874.0" layoutY="192.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/body.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="leggings" fitHeight="100.0" fitWidth="95.0" layoutX="875.0" layoutY="308.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/leggings.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="boots" fitHeight="100.0" fitWidth="95.0" layoutX="874.0" layoutY="430.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/boots.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="50.0" fitWidth="48.0" layoutX="366.0" layoutY="412.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/str.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="50.0" fitWidth="48.0" layoutX="366.0" layoutY="475.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/agi.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="50.0" fitWidth="48.0" layoutX="366.0" layoutY="536.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/dex.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="50.0" fitWidth="48.0" layoutX="543.0" layoutY="412.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/con.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="50.0" fitWidth="48.0" layoutX="543.0" layoutY="475.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/int.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="50.0" fitWidth="48.0" layoutX="543.0" layoutY="536.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/luk.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="39.0" fitWidth="38.0" layoutX="44.0" layoutY="506.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/Coin.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="gold" layoutX="99.0" layoutY="505.0" prefHeight="41.0" prefWidth="209.0" styleClass="tulis" text="gold" />
+      <Label fx:id="STR" layoutX="423.0" layoutY="420.0" styleClass="tulis" text="STR" />
+      <Label fx:id="AGI" layoutX="422.0" layoutY="485.0" styleClass="tulis" text="AGI" />
+      <Label fx:id="DEX" layoutX="423.0" layoutY="546.0" styleClass="tulis" text="DEX" />
+      <Label fx:id="CON" layoutX="599.0" layoutY="422.0" styleClass="tulis" text="CON" />
+      <Label fx:id="LUK" layoutX="602.0" layoutY="546.0" styleClass="tulis" text="LUK" />
+      <Label fx:id="INT" layoutX="604.0" layoutY="485.0" styleClass="tulis" text="INT" />
+      <ImageView fitHeight="27.0" fitWidth="27.0" layoutX="294.0" layoutY="338.0" onMouseEntered="#infoIN" onMouseExited="#infoOUT" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../img/chr.png" />
+         </image>
+      </ImageView>
+      <Rectangle fx:id="infoSQUARE" arcHeight="5.0" arcWidth="5.0" height="217.0" layoutX="314.0" layoutY="364.0" stroke="#b6b8f0" strokeType="INSIDE" strokeWidth="10.0" visible="false" width="369.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#58f27a" height="50.0" layoutX="43.0" layoutY="373.0" stroke="WHITE" strokeType="INSIDE" strokeWidth="5.0" width="264.0" />
+      <Label fx:id="infoHR" layoutX="336.0" layoutY="385.0" prefHeight="163.0" prefWidth="316.0" text="Label" textFill="#b5bbff" visible="false" wrapText="true" />
+      <Label fx:id="hp" layoutX="164.0" layoutY="387.0" styleClass="tulis" text="HP" />
+      <Button layoutX="44.0" layoutY="447.0" mnemonicParsing="false" onAction="#equipclick" prefHeight="41.0" prefWidth="264.0" text="Equip" />
+   </children>
+</AnchorPane>

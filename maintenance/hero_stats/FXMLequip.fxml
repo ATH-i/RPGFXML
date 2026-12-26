@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane id="AnchorPane" prefHeight="587.0" prefWidth="453.0" styleClass="bulletin-board" stylesheets="@fxmlherostats.css" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="maintenance.hero_stats.FXMLequipController">
+   <children>
+      <Label fx:id="lblhero" layoutX="201.0" layoutY="30.0" styleClass="tulis" text="Label" />
+      <ComboBox fx:id="cbHeadgear" layoutX="51.0" layoutY="110.0" prefWidth="150.0" promptText="Headgear" />
+      <ComboBox fx:id="cbSpecial" layoutX="51.0" layoutY="200.0" prefWidth="150.0" promptText="Accessory" />
+      <ComboBox fx:id="cbItem" layoutX="51.0" layoutY="301.0" prefWidth="150.0" promptText="Item" />
+      <ComboBox fx:id="cbBody" layoutX="241.0" layoutY="110.0" prefWidth="150.0" promptText="Body" />
+      <ComboBox fx:id="cbLeggings" layoutX="241.0" layoutY="200.0" prefWidth="150.0" promptText="Leggings" />
+      <ComboBox fx:id="cbBoots" layoutX="243.0" layoutY="301.0" prefWidth="150.0" promptText="Boots" />
+      <Button fx:id="save" layoutX="82.0" layoutY="429.0" mnemonicParsing="false" onAction="#saveclick" prefHeight="41.0" prefWidth="98.0" text="Save" />
+      <Button fx:id="back" layoutX="298.0" layoutY="429.0" mnemonicParsing="false" onAction="#backclick" prefHeight="41.0" prefWidth="98.0" text="Back" />
+      <Label layoutX="51.0" layoutY="75.0" styleClass="tulis" text="Headgear" />
+      <Label layoutX="243.0" layoutY="75.0" styleClass="tulis" text="Body" />
+      <Label layoutX="51.0" layoutY="167.0" styleClass="tulis" text="Accessory" />
+      <Label layoutX="239.0" layoutY="167.0" styleClass="tulis" text="Leggings" />
+      <Label layoutX="52.0" layoutY="265.0" styleClass="tulis" text="Item" />
+      <Label layoutX="245.0" layoutY="265.0" styleClass="tulis" text="Boots" />
+      <Label fx:id="lblBudget" layoutX="201.0" layoutY="378.0" styleClass="tulis" text="budget" />
+   </children>
+</AnchorPane>

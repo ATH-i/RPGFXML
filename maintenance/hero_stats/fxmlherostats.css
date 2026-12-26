@@ -1,0 +1,128 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+
+}
+.button {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-background-color: linear-gradient(#2c1f14, #4a3421);
+    -fx-border-color: #b8860b;
+    -fx-cursor:hand;
+    -fx-text-fill: #f5e6c8;
+}
+.button:hover{
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-background-color: rgba(80, 55, 25, 0.9);
+    -fx-text-fill: #ffe082;
+}
+.button:pressed{
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-cursor: default;
+}
+.tulis{
+    -fx-font-family: "Terminal 16 Unicode";
+}
+.inv-btn {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-opacity: 1.0;         
+    -fx-cursor: hand;
+}
+
+.inv-btn:hover {
+    -fx-opacity: 1.4;          
+}
+
+.inv-btn:pressed {
+    -fx-opacity: 0.6;
+    -fx-cursor: default;
+}
+
+.bulletin-board {
+
+    -fx-background-color:
+
+        linear-gradient(from 0% 0% to 0% 100%,
+            #36130B 0%,
+            #2A0E08 6%,
+            #36130B 12%,
+            #40160D 18%,
+            #2A0E08 24%,
+            #36130B 30%,
+            #3D140A 36%,
+            #2A0E08 42%,
+            #36130B 48%,
+            #40160D 54%,
+            #2A0E08 60%,
+            #36130B 66%,
+            #3D140A 72%,
+            #2A0E08 78%,
+            #36130B 84%,
+            #40160D 90%,
+            #2A0E08 96%,
+            #36130B 100%
+        ),
+
+        #592B2B,
+
+        #FFDEB8;
+    
+    -fx-background-insets:
+        0,
+        8,
+        24,
+        24;
+
+    -fx-border-color: #36130B;
+    -fx-border-width: 2;
+    -fx-border-insets: 0;
+
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 16, 0.35, 0, 4);
+
+    -fx-padding: 40;
+}
+.combo-box {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-background-color: linear-gradient(#2c1f14, #4a3421);
+    -fx-border-color: #b8860b;
+    -fx-cursor:hand;
+}
+.combo-box .list-cell {
+    -fx-text-fill: #f5e6c8;
+    -fx-background-color: linear-gradient(#2c1f14, #4a3421);
+    -fx-cursor: hand;
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: rgba(80, 55, 25, 0.9);
+    -fx-text-fill: #ffe082;
+    -fx-cursor: hand;
+}
+
+.combo-box:hover{
+    -fx-background-color: rgba(80, 55, 25, 0.9);
+    -fx-text-fill: #ffe082;
+    -fx-cursor: hand;
+}
+
+.combo-box:pressed{
+    -fx-cursor: default;
+}
+.text-field {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-background-color: burlywood;
+    -fx-text-fill: black;
+    -fx-border-color: transparent;
+    -fx-background-insets: 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+

@@ -1,0 +1,127 @@
+/*
+ * Empty Stylesheet file.
+ */
+
+.mainFxmlClass {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    
+}
+.inv-btn {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-border-color: transparent;
+    -fx-border-width: 0;
+    -fx-padding: 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+    -fx-opacity: 1.0;         
+    -fx-cursor: hand;
+}
+
+.inv-btn:hover {
+    -fx-opacity: 1.4;          
+}
+
+.inv-btn:pressed {
+    -fx-opacity: 0.6;
+    -fx-cursor: default;
+}
+.combo-box {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-background-color: linear-gradient(#2c1f14, #4a3421);
+    -fx-border-color: #b8860b;
+    -fx-cursor:hand;
+}
+.combo-box .list-cell {
+    -fx-text-fill: #f5e6c8;
+    -fx-background-color: linear-gradient(#2c1f14, #4a3421);
+    -fx-cursor: hand;
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: rgba(80, 55, 25, 0.9);
+    -fx-text-fill: #ffe082;
+    -fx-cursor: hand;
+}
+
+.combo-box {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-background-color: linear-gradient(#2c1f14, #4a3421);
+    -fx-border-color: #b8860b;
+    -fx-cursor:hand;
+}
+.combo-box .list-cell {
+    -fx-text-fill: #f5e6c8;
+    -fx-background-color: linear-gradient(#2c1f14, #4a3421);
+    -fx-cursor: hand;
+}
+
+.combo-box .list-cell:hover {
+    -fx-background-color: rgba(80, 55, 25, 0.9);
+    -fx-text-fill: #ffe082;
+    -fx-cursor: hand;
+}
+
+.combo-box:hover{
+    -fx-background-color: rgba(80, 55, 25, 0.9);
+    -fx-text-fill: #ffe082;
+    -fx-cursor: hand;
+}
+
+.combo-box:pressed{
+    -fx-cursor: default;
+}
+.button {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-font-size: 12px;
+    -fx-pref-height: 44px;
+    -fx-background-color: linear-gradient(#2c1f14, #4a3421);
+    -fx-border-color: #b8860b;
+    -fx-border-width: 1.5;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-text-fill: #f5e6c8;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-background-color: linear-gradient(#4a3421, #7a5a32);
+    -fx-text-fill: #ffe082;
+}
+.text-area {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-text-fill: black;
+    -fx-background-color: burlywood;
+    -fx-control-inner-background: transparent;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+.text-area .scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.text-area .scroll-pane .viewport {
+    -fx-background-color: transparent;
+}
+
+.text-area .scroll-pane .content {
+    -fx-background-color: transparent;
+}
+.label{
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-text-fill: black;
+}
+.text-field {
+    -fx-font-family: "Terminal 16 Unicode";
+    -fx-background-color: burlywood;
+    -fx-text-fill: white;
+    -fx-border-color: transparent;
+    -fx-background-insets: 0;
+    -fx-focus-color: transparent;
+    -fx-faint-focus-color: transparent;
+}
+
+
